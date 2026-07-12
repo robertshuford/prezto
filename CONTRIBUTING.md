@@ -40,7 +40,7 @@ To work on Prezto without affecting your current configuration:
 ```sh
 mkdir devel-zprezto
 cd devel-zprezto
-git clone --recursive https://github.com/sorin-ionescu/prezto.git .zprezto
+git clone --recursive https://github.com/robertshuford/prezto.git .zprezto
 ZDOTDIR=$(pwd)
 echo "Your development ZDOTDIR is $ZDOTDIR"
 setopt EXTENDED_GLOB
